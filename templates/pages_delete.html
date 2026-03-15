@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<h1>Confirmar borrado</h1>
+
+<p>¿Seguro que querés borrar este proyecto?</p>
+
+<form method="post">
+
+{% csrf_token %}
+
+<button class="btn btn-danger">Borrar</button>
+
+</form>
+
+{% endblock %}

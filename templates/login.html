@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-5" style="max-width:500px">
+
+<h2 class="mb-4 text-center">Iniciar sesión</h2>
+
+<form method="post" class="card card-body shadow">
+
+    {% csrf_token %}
+
+    <div class="mb-3">
+        <label class="form-label">Usuario</label>
+        {{ form.username }}
+    </div>
+
+    <div class="mb-3">
+        <label class="form-label">Contraseña</label>
+        {{ form.password }}
+    </div>
+
+    <button class="btn btn-success w-100">
+        Entrar
+    </button>
+
+</form>
+
+</div>
+
+{% endblock %}

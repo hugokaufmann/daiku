@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<div class="container mt-4" style="max-width:600px">
+
+<h2 class="mb-4">Nuevo Proyecto</h2>
+
+<form method="post" enctype="multipart/form-data" class="card card-body shadow">
+
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button class="btn btn-primary">
+Guardar
+</button>
+
+</form>
+
+</div>
+
+{% endblock %}

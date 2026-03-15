@@ -1,3 +1,10 @@
+## IDEA DE PROYECTO FINAL
+
+quiero un porfolio donde pueda mostrar trabajos de carpintería míos y que tenga un blog integrado
+donde los navegantes puedan likear y comentar.
+
+
+
 ## MODELO DE DATOS
 from django.db import models
 from django.contrib.auth.models import User
